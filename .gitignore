@@ -1,0 +1,8 @@
+.tools/
+*.zip
+node_modules/
+/Yallaling-Portfolio/
+/Portfolio-Design-Plan.md
+/Yallaling-Cinematic-Portrait.png
+.env
+.env.*
